@@ -2,3 +2,9 @@ The ExperiencePlayer class is a class that inherits all experienced based method
 
 **How To use:**
 
+<pre><code>
+ExperiencePlayer player = new ExperiencePlayer(player);
+ExperiencePlayer player = new ExperiencePlayer(playerName);
+ExperiencePlayer player = new ExperiencePlayer(offlinePlayer);
+ExperiencePlayer player = new ExperiencePlayer(uuid);
+</code></pre>
