@@ -29,5 +29,14 @@ if (experiencePlayer.hasCustomArmorEquipped()) {
 
 _**All methods:**_
 
-> test
-> test
+> #getPlayer()
+* Returns a org.bukkit.entity.Player;
+
+> #getExperienceLevel()
+* Returns an integer
+
+> #getTotalExperience()
+* Returns an integer
+
+> #getExp()
+* Returns a float
