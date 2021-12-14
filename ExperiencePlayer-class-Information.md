@@ -29,14 +29,4 @@ if (experiencePlayer.hasCustomArmorEquipped()) {
 
 _**All methods:**_
 
-> #getPlayer()
-* Returns a org.bukkit.entity.Player;
-
-> #getExperienceLevel()
-* Returns an integer
-
-> #getTotalExperience()
-* Returns an integer
-
-> #getExp()
-* Returns a float
+> https://github.com/iLucaH/AdvancedArmor/blob/master/src/main/java/me/ilucah/advancedarmor/handler/apimanager/ExperiencePlayer.java
