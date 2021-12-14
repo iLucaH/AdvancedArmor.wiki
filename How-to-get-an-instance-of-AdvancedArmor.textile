@@ -1,1 +1,26 @@
-!https://ibb.co/xm1mXqb(text)!
+<pre><code>
+public class MainClass extends JavaPlugin {
+	
+    public AdvancedArmor advancedArmor;
+
+	@Override
+	public void onEnable() {
+        this.advancedArmor = (AdvancedArmor) getServer().getPluginManager().getPlugin("AdvancedArmor");
+        if (this.advancedArmor != null || advancedArmor instanceof AdvancedArmor) {
+        	Bukkit.getLogger().info("Successfully hooked into AdvancedArmor");
+        } else {
+        	Bukkit.getLogger().severe("Plugin failed to hook into advanced Armor");
+        	Bukkit.getLogger().severe("Plugin Automatically Shuttingdown.");
+        	Bukkit.shutdown();
+        }
+	}
+	
+	@Override
+	public void onDisable() {
+		
+	}
+	
+	public AdvancedArmor getAdvancedArmor() {
+		return this.advancedArmor;
+	}
+}</code></pre>
