@@ -10,10 +10,12 @@ ExperiencePlayer experiencePlayer = new ExperiencePlayer(offlinePlayer);
 ExperiencePlayer experiencePlayer = new ExperiencePlayer(uuid);
 </code></pre>
 
+
 **Get a players total boost:**
 <pre><code>
 double totalBoost = experiencePlayer.getCalculatedPercentagePlayerArmorExpBoost();
 </code></pre>
+
 
 **Check if a player is wearing custom EXP armor:**
 <pre><code>
@@ -23,3 +25,9 @@ if (experiencePlayer.hasCustomArmorEquipped()) {
     // They don't
 }
 </code></pre>
+
+
+_**All methods:**_
+
+> test
+> test
