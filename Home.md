@@ -4,4 +4,4 @@ Places to visit:
 
  - [How to use the API](https://github.com/iLucaH/AdvancedArmor/wiki/How-to-use-the-API)
  - [Commands](https://github.com/iLucaH/AdvancedArmor/wiki/Commands)
- - Permissions
+ - [Permissions](https://github.com/iLucaH/AdvancedArmor/wiki/Permissions)
