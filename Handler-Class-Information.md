@@ -8,32 +8,33 @@ AdvancedArmor class method:
 * Returns the handler class
 
 
+
 **How to get a list of all registered armor:**
 <pre><code>
 #getHandler().getArmor()
 </code></pre>
 
 
-**Adding your own custom armor through your plugin**
+**Adding your own custom armor through your plugin:**
 <pre><code>
-		// Our multiplier boost amounts
-		int helmetBoost = 10;
-		int chestplateBoost = 10;
-		int leggingsBoost = 10;
-		int bootsBoost = 10;
+// Our multiplier boost amounts
+int helmetBoost = 10;
+int chestplateBoost = 10;
+int leggingsBoost = 10;
+int bootsBoost = 10;
+
+// List for the lore we want on the armor
+List<String> armorLore = new ArrayList<String>();
+armorLore.add("This is a line in the lore");
 		
-		// List for the lore we want on the armor
-		List<String> armorLore = new ArrayList<String>();
-		armorLore.add("This is a line in the lore");
+// Map to hold all the enchants we want added
+Map<Enchantment, Integer> enchants = new HashMap<Enchantment, Integer>();
+enchants.put(Enchantment.PROTECTION_ENVIRONMENTAL, 5);
 		
-		// Map to hold all the enchants we want added
-		Map<Enchantment, Integer> enchants = new HashMap<Enchantment, Integer>();
-		enchants.put(Enchantment.PROTECTION_ENVIRONMENTAL, 5);
+// Initialising the armor variable
+Armor newArmor = new Armor("Name", "DisplayName", BoostType.EXP, helmetBoost, chestplateBoost,
+	             leggingsBoost, bootsBoost, armorLore, new ArmorColor("CUSTOMCOLOR", 10, 10, 10), enchants);
 		
-		// Initialising the armor variable
-		Armor newArmor = new Armor("Name", "DisplayName", BoostType.EXP, helmetBoost, chestplateBoost,
-				leggingsBoost, bootsBoost, armorLore, new ArmorColor("CUSTOMCOLOR", 10, 10, 10), enchants);
-		
-		// Adding it to the armor list in the handler class
-		plugin.getAdvancedArmor().getHandler().getArmor().add(newArmor);
+// Adding it to the armor list in the handler class
+#getHandler().getArmor().add(newArmor);
 </code></pre>
