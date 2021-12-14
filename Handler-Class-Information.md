@@ -38,3 +38,7 @@ Armor newArmor = new Armor("Name", "DisplayName", BoostType.EXP, helmetBoost, ch
 // Adding it to the armor list in the handler class
 #getHandler().getArmor().add(newArmor);
 </code></pre>
+
+
+> Link to the class for more information: 
+* https://github.com/iLucaH/AdvancedArmor/blob/master/src/main/java/me/ilucah/advancedarmor/handler/Handler.java
