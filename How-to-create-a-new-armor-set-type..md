@@ -30,3 +30,28 @@ Armor:
         Leggings-Percentage: 30
         Boots-Percentage: 40
 </code></pre>
+
+.
+So what Enchants Names can you add?
+<pre><code>
+Names:
+
+- Fireaspect
+- Sharpness
+- Smite
+- Punch
+- Looting
+- Fortune
+- Baneofarthropods
+- Power
+- Flame
+- Infinity
+- Unbreaking
+- Efficiency
+- Thorns
+- Projectile_protection or just Projectile
+- Protection
+- Blast_Protection or just Blast
+- Fire_Protection or just Fire
+- Mending
+</code></pre>
