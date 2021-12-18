@@ -9,7 +9,7 @@ Money-Armor: # This is for enabling dependencies for armor.
     Essentials-Enabled: false # True to use essentials as a sell dependency.
     ShopGUIPlus-Enabled: false # True to use ShopGUI+ as a sell dependency.
 
-Armor: # This is the section to handle your armor. See [here](https://github.com/iLucaH/AdvancedArmor/wiki/How-to-create-a-new-armor-set-type.) for more info.
+Armor: # This is the section to handle your armor. See https://github.com/iLucaH/AdvancedArmor/wiki/How-to-create-a-new-armor-set-type for more info.
   Types:
     Helix: # This is the name of the armor set
       Name: '&2&lHelix &f&l%armor_type%' # This is the display name
@@ -21,7 +21,7 @@ Armor: # This is the section to handle your armor. See [here](https://github.com
         - '&2&l * &fChestplate Piece: 20% EXP Boost'
         - '&2&l * &fLeggings Piece: 30% EXP Boost'
         - '&2&l * &fBoots Piece: 40% EXP Boost'
-      Enchants: # These are the enchants you can add. See: [here](https://github.com/iLucaH/AdvancedArmor/wiki/How-to-create-a-new-armor-set-type.) for more info.
+      Enchants: # These are the enchants you can add. See: https://github.com/iLucaH/AdvancedArmor/wiki/How-to-create-a-new-armor-set-type for more info.
         Unbreaking: 10
       Boost: # This is where you can manage the boost outcome.
         Type: 'EXP' # This is the type. 'EXP' is experience, 'Money' Is money.
