@@ -9,6 +9,7 @@ Money-Armor: # This is for enabling dependencies for armor.
     Essentials-Enabled: false # True to use essentials as a sell dependency.
     ShopGUIPlus-Enabled: false # True to use ShopGUI+ as a sell dependency.
     InfiniteChestPro: # This section controls the InfiniteChestPro hook.
+    UltraPrisonCore-Enabled: false
       Enabled: false # True to use InfiniteChestPro as a sell dependency.
       HookType: 'Essentials' # This is the currency type that you enable with this plugin. 'Essentials' for essentials, 'ShopGUIPlus' for ShopGUI+
 
