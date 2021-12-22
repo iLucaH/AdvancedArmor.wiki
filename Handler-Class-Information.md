@@ -38,7 +38,7 @@ itemFlags.add(new Flag(ItemFlag.HIDE_ENCHANTS, false)); // This will add the HID
 		
 // Initialising the armor variable
 Armor newArmor = new Armor("Name", "DisplayName", BoostType.EXP, helmetBoost, chestplateBoost,
-	             leggingsBoost, bootsBoost, armorLore, new ArmorColor("CUSTOMCOLOR", 10, 10, 10), enchants);
+	             leggingsBoost, bootsBoost, armorLore, new ArmorColor("CUSTOMCOLOR", 10, 10, 10), enchants, itemFlags);
 		
 // Adding it to the armor list in the handler class
 #getHandler().getArmor().add(newArmor);
