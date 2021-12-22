@@ -30,6 +30,11 @@ armorLore.add("This is a line in the lore");
 // Map to hold all the enchants we want added
 Map<Enchantment, Integer> enchants = new HashMap<Enchantment, Integer>();
 enchants.put(Enchantment.PROTECTION_ENVIRONMENTAL, 5);
+
+// List to hold all the Item flags we want
+List<me.ilucah.advancedarmor.armor.Flag> itemFlags = new ArrayList<>();
+itemFlags.add(new Flag(null, true)); // This will set the item to unbreakable.
+itemFlags.add(new Flag(ItemFlag.HIDE_ENCHANTS, false)); // This will add the HIDE_ENCHANTS item flag.
 		
 // Initialising the armor variable
 Armor newArmor = new Armor("Name", "DisplayName", BoostType.EXP, helmetBoost, chestplateBoost,
