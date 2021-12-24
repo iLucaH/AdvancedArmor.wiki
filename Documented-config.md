@@ -27,6 +27,11 @@ Armor: # This is the section to handle your armor. See https://github.com/iLucaH
         - '&2&l * &fBoots Piece: 40% EXP Boost'
       Enchants: # These are the enchants you can add. See: https://github.com/iLucaH/AdvancedArmor/wiki/How-to-create-a-new-armor-set-type for more info.
         Unbreaking: 10
+      Flags: # Item Flags
+        Unbreakable: false # True to set the item to unbreakable. 
+        HIDE_UNBREAKABLE: false # True to hide the unbreakable tag.
+        HIDE_ATTRIBUTES: false # True to hide all attribue tags.
+        HIDE_ENCHANTS: false # True to hide Enchants in the item lore.
       Boost: # This is where you can manage the boost outcome.
         Type: 'EXP' # This is the type. 'EXP' is experience, 'Money' Is money.
         Helmet-Percentage: 10 # This number assigns the helmet boost percentage.
@@ -45,6 +50,11 @@ Armor: # This is the section to handle your armor. See https://github.com/iLucaH
         - '&b&l * &fBoots Piece: 60% EXP Boost'
       Enchants:
         Unbreaking: 10
+      Flags:
+        Unbreakable: false
+        HIDE_UNBREAKABLE: false
+        HIDE_ATTRIBUTES: false
+        HIDE_ENCHANTS: false
       Boost:
         Type: 'EXP'      
         Helmet-Percentage: 30
@@ -63,6 +73,11 @@ Armor: # This is the section to handle your armor. See https://github.com/iLucaH
         - '&7&l * &fBoots Piece: 80% EXP Boost'
       Enchants:
         Unbreaking: 10
+      Flags:
+        Unbreakable: false
+        HIDE_UNBREAKABLE: false
+        HIDE_ATTRIBUTES: false
+        HIDE_ENCHANTS: false
       Boost:
         Type: 'EXP'      
         Helmet-Percentage: 50
@@ -81,6 +96,11 @@ Armor: # This is the section to handle your armor. See https://github.com/iLucaH
         - '&c&l * &a4 Piece: &240% EXP Boost'
       Enchants:
         Unbreaking: 10
+      Flags:
+        Unbreakable: false
+        HIDE_UNBREAKABLE: false
+        HIDE_ATTRIBUTES: false
+        HIDE_ENCHANTS: false
       Boost:
         Type: 'EXP'
         Helmet-Percentage: 10
@@ -100,6 +120,11 @@ Armor: # This is the section to handle your armor. See https://github.com/iLucaH
       Enchants:
         Unbreaking: 10
         Protection: 10
+      Flags:
+        Unbreakable: false
+        HIDE_UNBREAKABLE: false
+        HIDE_ATTRIBUTES: false
+        HIDE_ENCHANTS: false
       Boost:
         Type: 'EXP'
         Helmet-Percentage: 50
@@ -119,6 +144,11 @@ Armor: # This is the section to handle your armor. See https://github.com/iLucaH
       Enchants:
         Unbreaking: 10
         Protection: 10
+      Flags:
+        Unbreakable: false
+        HIDE_UNBREAKABLE: false
+        HIDE_ATTRIBUTES: false
+        HIDE_ENCHANTS: false
       Boost:
         Type: 'EXP'
         Helmet-Percentage: 12
@@ -139,6 +169,11 @@ Armor: # This is the section to handle your armor. See https://github.com/iLucaH
         Unbreaking: 10
         Protection: 10
         Fireprotection: 10
+      Flags:
+        Unbreakable: false
+        HIDE_UNBREAKABLE: false
+        HIDE_ATTRIBUTES: false
+        HIDE_ENCHANTS: false
       Boost:
         Type: 'EXP'
         Helmet-Percentage: 15
@@ -158,6 +193,11 @@ Armor: # This is the section to handle your armor. See https://github.com/iLucaH
       Enchants:
         Unbreaking: 10
         Protection: 10
+      Flags:
+        Unbreakable: false
+        HIDE_UNBREAKABLE: false
+        HIDE_ATTRIBUTES: false
+        HIDE_ENCHANTS: false
       Boost:
         Type: 'MONEY'
         Helmet-Percentage: 15
@@ -177,6 +217,11 @@ Armor: # This is the section to handle your armor. See https://github.com/iLucaH
       Enchants:
         Unbreaking: 10
         Protection: 10
+      Flags:
+        Unbreakable: false
+        HIDE_UNBREAKABLE: false
+        HIDE_ATTRIBUTES: false
+        HIDE_ENCHANTS: false
       Boost:
         Type: 'MONEY'
         Helmet-Percentage: 10
