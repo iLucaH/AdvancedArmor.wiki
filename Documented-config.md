@@ -6,12 +6,22 @@
 
 Money-Armor: # This is for enabling dependencies for armor.
   Economy-Dependencies:
-    Essentials-Enabled: false # True to use essentials as a sell dependency.
-    ShopGUIPlus-Enabled: false # True to use ShopGUI+ as a sell dependency.
-    InfiniteChestPro: # This section controls the InfiniteChestPro hook.
+    Essentials-Enabled: false # true to enable as an economy dependancy.
+    ShopGUIPlus-Enabled: false
     UltraPrisonCore-Enabled: false
-      Enabled: false # True to use InfiniteChestPro as a sell dependency.
+    ClipAutoSell-Enabled: false
+    InfiniteChestPro:
+      Enabled: false
       HookType: 'Essentials' # This is the currency type that you enable with this plugin. 'Essentials' for essentials, 'ShopGUIPlus' for ShopGUI+
+Coin-Armor:
+  Economy-Dependencies:
+    SuperMobCoins-Enabled: false
+    KrakenMobCoins-Enabled: false
+    TheOnlyMobCoins-Enabled: false
+    QuadrexMobCoins-Enabled: false
+Token-Armor:
+  Economy-Dependencies:
+    UltraPrisonCore-Enabled: false
 
 Armor: # This is the section to handle your armor. See https://github.com/iLucaH/AdvancedArmor/wiki/How-to-create-a-new-armor-set-type for more info.
   Types:
@@ -33,7 +43,7 @@ Armor: # This is the section to handle your armor. See https://github.com/iLucaH
         HIDE_ATTRIBUTES: false # True to hide all attribue tags.
         HIDE_ENCHANTS: false # True to hide Enchants in the item lore.
       Boost: # This is where you can manage the boost outcome.
-        Type: 'EXP' # This is the type. 'EXP' is experience, 'Money' Is money.
+        Type: 'EXP' # This is the type. 'EXP' is experience, 'MONEY' Is money, 'COIN' is coin and 'TOKEN'.
         Helmet-Percentage: 10 # This number assigns the helmet boost percentage.
         Chestplate-Percentage: 20 # This number assigns the chestplate boost percentage.
         Leggings-Percentage: 30 # This number assigns the leggings boost percentage.
@@ -228,6 +238,33 @@ Armor: # This is the section to handle your armor. See https://github.com/iLucaH
         Chestplate-Percentage: 20
         Leggings-Percentage: 30
         Boots-Percentage: 40
+    Sunkist:
+      Name: '<GRADIENT:F4FF00>&lPiggyBank %armor_type%</GRADIENT:FF7400>'
+      ArmorColor: 'ORANGE'
+      Lore:
+        - '<GRADIENT:F4FF00> * Token Boost Armor</GRADIENT:FF7400>'
+        - '&r'
+        - '<GRADIENT:F4FF00> * 1 Piece: 30% Money Boost</GRADIENT:FF7400>'
+        - '<GRADIENT:F4FF00> * 2 Piece: 60% Money Boost</GRADIENT:FF7400>'
+        - '<GRADIENT:F4FF00> * 3 Piece: 90% Money Boost</GRADIENT:FF7400>'
+        - '<GRADIENT:F4FF00> * 4 Piece: 120% Money Boost</GRADIENT:FF7400>'
+      Enchants:
+        Unbreaking: 10
+        Protection: 10
+      Flags:
+        Unbreakable: true
+        HIDE_UNBREAKABLE: false
+        HIDE_ATTRIBUTES: false
+        HIDE_ENCHANTS: false
+      Boost:
+        Type: 'TOKEN'
+        Helmet-Percentage: 30
+        Chestplate-Percentage: 30
+        Leggings-Percentage: 30
+        Boots-Percentage: 30
+
+
+
 
 ArmorColor: # This is where you can create armor color pallets. 
   RED: # The name of the pallet in capitals. 
