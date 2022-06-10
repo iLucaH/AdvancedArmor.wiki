@@ -1,5 +1,23 @@
 # BoostType enum
 
+## Information
+This enum is used to assign a boost type to armor. There is a list of 100+ boost type enums that can be used. Each enum has a string param which is used as a config section identifier for assigning a message. If no config section is found in the messages.yml for that boost type, no message will be sent. Here is an example of how to assign a message for a boost type that is not already implemented by default.
+```yaml
+boost-messages:
+  exp:
+    enabled: false
+    message:
+      - '&a&l+ %amount% Experience &7(EXP Armor)'
+  money:
+    enabled: true
+    message:
+      - '&a&l+ $%amount% &7(Money Armor)'
+  shards: # The custom boost type message config section.
+    enabled: true
+    message:
+      - '&a insert message here %amount%' 
+```
+
 ## List:
 
 Syntax: Outside() = enum name. Inside() = config path.
