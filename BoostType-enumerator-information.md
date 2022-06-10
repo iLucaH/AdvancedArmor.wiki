@@ -145,3 +145,7 @@ Syntax: Outside() = enum name. Inside() = config path.
 - PRESTIGES("prestiges"),
 - RANKS("ranks"),
 - REBIRTHS("rebirths")
+
+## Additional Information
+
+View the class: [here](https://github.com/iLucaH/AdvancedArmor/blob/master/src/main/java/me/ilucah/advancedarmor/armor/BoostType.java).
