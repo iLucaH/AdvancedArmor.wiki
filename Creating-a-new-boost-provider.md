@@ -28,13 +28,18 @@ Using the `AdvancedArmorAPI#registerProviders()` method, we can use the BiBoostP
 AdvancedArmor instance = AdvancedArmorAPI.getInstance().getPlugin();
 instance.getAPI().registerProviders(new BiBoostProvider<AutoSellEvent, SellAllEvent>(instance, BoostType.MONEY) {
     @Override
+    @EventHandler(priority = EventPriority.LOWEST)
     public void onBoostT(AutoSellEvent event) {}
 
     @Override
+    @EventHandler(priority = EventPriority.LOWEST)
     public void onBoostV(SellAllEvent event) {}
 }, AutoSellEvent.class, SellAllEvent.class);
 ```
 
 It is possible to use 3 events using the TriBoostProvider in the same implementation as above.
 
+## Important information.
+
+- The onBoost method must have an EventHandler annotation mapped to ensure that the event is being listened for. The EventHandler class does not have the @Inherited annotation, therefor has to be added manually. 
 
