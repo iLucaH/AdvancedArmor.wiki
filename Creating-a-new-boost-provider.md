@@ -8,10 +8,13 @@ To assure that your plugin is compatible, it must have an event to listen for su
 # Creating a boost provider
 
 Example:
+
+In this example, the PlayerExpChangeEvent is being used to demonstrate boosting the amount of experience earned by a player. We use the API class method `#registerBoostProvider()` and pass through an instance of a BoostProvider which is constructed inside the method. We parse the PlayerExpChangeEvent as a type parameter, and we use the BoostType enum in the BoostProvider constructor to show that we want to boost EXP. We add the EventHandler annotation to show that we are listening for the event. The `PlayerExpChangeEvent#setAmount()` method is being used along side the inherited `BoostProvider#resolveNewAmount()` method to calculate the new amount based on the amount earned allocated in the event.
 ```java
 AdvancedArmor instance = AdvancedArmorAPI.getInstance().getPlugin();
 instance.getAPI().registerBoostProvider(PlayerExpChangeEvent.class, new BoostProvider<PlayerExpChangeEvent>(instance, BoostType.EXP) {
     @Override
+    @EventHandler(priority = EventPriority.LOWEST)
     public void onBoost(PlayerExpChangeEvent event) {
         event.setAmount((int) resolveNewAmount(event.getPlayer(), event.getAmount()));
     }
