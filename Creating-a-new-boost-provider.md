@@ -1,0 +1,1 @@
+Boost providers allow you to boost currencies and items not included with AdvancedArmor.
