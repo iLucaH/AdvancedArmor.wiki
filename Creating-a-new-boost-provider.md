@@ -8,7 +8,7 @@ To assure that your plugin is compatible, it must have an event to listen for su
 # Creating a boost provider
 
 Example:
-<code>
+```java
 AdvancedArmor instance = AdvancedArmorAPI.getInstance().getPlugin();
 instance.getAPI().registerBoostProvider(PlayerExpChangeEvent.class, new BoostProvider<PlayerExpChangeEvent>(instance, BoostType.EXP) {
     @Override
@@ -16,5 +16,5 @@ instance.getAPI().registerBoostProvider(PlayerExpChangeEvent.class, new BoostPro
         event.setAmount((int) resolveNewAmount(event.getPlayer(), event.getAmount()));
     }
 });
-</code>
+```
 
