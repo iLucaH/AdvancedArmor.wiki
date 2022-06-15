@@ -39,7 +39,21 @@ instance.getAPI().registerProviders(new BiBoostProvider<AutoSellEvent, SellAllEv
 
 It is possible to use 3 events using the TriBoostProvider in the same implementation as above.
 
+## Async events
+Bukkit allows you to fire async events in the event bus, which will cause conflicts with the boost provider since it calls another event which has to remain synchronous. To combat this, you can include optional:[true:false] to the constructor of the boost provider class. Example can be seen here:
+```java
+AdvancedArmor instance = AdvancedArmorAPI.getInstance().getPlugin();
+instance.getAPI().registerBoostProvider(PlayerExpChangeEvent.class, new BoostProvider<PlayerExpChangeEvent>(instance, BoostType.EXP, true) { // <- true
+    @Override
+    @EventHandler(priority = EventPriority.LOWEST)
+    public void onBoost(PlayerExpChangeEvent event) {
+        event.setAmount((int) resolveNewAmount(event.getPlayer(), event.getAmount()));
+    }
+});
+```
+
 ## Important information.
 
 - The onBoost method must have an EventHandler annotation mapped to ensure that the event is being listened for. The EventHandler class does not have the @Inherited annotation, therefor has to be added manually. 
+- It is important to add to the constructor if the listening event is asynchronous. 
 
